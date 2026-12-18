@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Fake News Detector
 
 ### Machine Learning-Powered News Classification System
@@ -23,3 +24,7 @@ This project aims to detect misinformation by analyzing news text and predicting
 
 - GitHub: [merajpk](https://github.com/merajpk)
 - LinkedIn: [Md. Meraj PK](https://www.linkedin.com/in/md-meraj-pk-9b0800348)
+=======
+# Fake-News-Detector
+A machine learning-based Fake News Detection system that analyzes news text and classifies it as Fake or Real using Natural Language Processing (NLP) and Logistic Regression.
+>>>>>>> 571ee671f9785eddaa36c9a5445d9fa51d580d64
